@@ -28,8 +28,7 @@ Java-Мышь taem presents our profect at this wiki space
 
 ## ER-Диаграмма базы данных:
 
-![Диграмма БД: ](https://drive.google.com/file/d/1OI5YAzyKvPXWazHQkLKXPGsrCaacQgE3/view?usp=sharing)
-<img src="https://drive.google.com/file/d/1OI5YAzyKvPXWazHQkLKXPGsrCaacQgE3/preview" width="640" height="480"></p>
+![](https://lh3.googleusercontent.com/pw/AMWts8B3OcwHDiZFPHnIRrJkg9R6VJR8zurg_Q_CaMdlyYpRM3S8vwLaSGWUXhtXkCq_gQJ2_u8HrgVh1QysZL1r79ONcHk5dSJCm6ns5OZAGrznkfZvliLPKttF5CduP58E4g4dh5gkMNiyNx8ITR5v-Mz-=w1280-h759-no?authuser=0)
 
 ## Классы
 
