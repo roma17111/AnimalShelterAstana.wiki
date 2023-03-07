@@ -1,4 +1,4 @@
-Java-Мышь taem presents our profect at this wiki space
+Курс Java-Мышь taem presents our profect at this wiki space
 
 # Описание проекта Animal Shelter
 
@@ -28,7 +28,7 @@ Java-Мышь taem presents our profect at this wiki space
 
 ## ER-Диаграмма базы данных:
 
-![Наглядная таблица взаимодействия БД:](https://web.telegram.org/k/#-972169688)
+![Наглядная таблица взаимодействия БД:](https://drive.google.com/file/d/1OI5YAzyKvPXWazHQkLKXPGsrCaacQgE3/view?usp=sharing)
 
 ## Классы
 
