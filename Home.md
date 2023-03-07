@@ -34,11 +34,10 @@ Java-Мышь taem presents our profect at this wiki space
 
 В проекте используются следующие классы:
 
-- [Ссылка на JavaDoc](https://github.com/roma17111/AnimalShelterAstana/blob/dev/javadoc/animal/shelter/animalsshelter/ShelterAnimalsRun.html){:target="_blank"}: класс, который запускает приложение.
-- AshaBot: класс, который реализует обработку входящих сообщений от пользователя.
-- Animal: класс, который представляет животное в приюте.
-- Shelter: класс, который представляет сам приют и содержит список животных.
-- User: класс, который представляет пользователя бота и содержит информацию о нем, например, контактную информацию.
+- [ShelterAnimalsRun.java](https://github.com/roma17111/AnimalShelterAstana/blob/dev/src/main/java/animal/shelter/animalsshelter/ShelterAnimalsRun.java): класс, который запускает приложение.
+- [model](https://github.com/roma17111/AnimalShelterAstana/tree/dev/src/main/java/animal/shelter/animalsshelter/model): классы, которые реализует сущности Базы данных.
+- [controllers](https://github.com/roma17111/AnimalShelterAstana/tree/dev/src/main/java/animal/shelter/animalsshelter/controllers): классы, которые относиться к логике взаимодействия.
+- [service](https://github.com/roma17111/AnimalShelterAstana/tree/dev/src/main/java/animal/shelter/animalsshelter/service) - классы для работы с репозиториями и базой данных
 
 ## Java Doc
 
