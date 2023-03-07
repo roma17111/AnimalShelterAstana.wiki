@@ -34,7 +34,7 @@ Java-Мышь taem presents our profect at this wiki space
 
 В проекте используются следующие классы:
 
-- AshaApplication: класс, который запускает приложение.
+- [ShelterAnimalsRun](https://github.com/roma17111/AnimalShelterAstana/blob/master/javadoc/animal/shelter/animalsshelter/ShelterAnimalsRun.html): класс, который запускает приложение.
 - AshaBot: класс, который реализует обработку входящих сообщений от пользователя.
 - Animal: класс, который представляет животное в приюте.
 - Shelter: класс, который представляет сам приют и содержит список животных.
