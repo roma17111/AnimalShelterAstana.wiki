@@ -28,7 +28,7 @@ Java-Мышь taem presents our profect at this wiki space
 
 ## ER-Диаграмма базы данных:
 
-![Диграмма БД: ](https://drive.google.com/file/d/1OI5YAzyKvPXWazHQkLKXPGsrCaacQgE3/preview)
+![Диграмма БД: ](https://drive.google.com/file/d/1OI5YAzyKvPXWazHQkLKXPGsrCaacQgE3/view?usp=sharing)
 
 ## Классы
 
@@ -55,7 +55,9 @@ Java-Мышь taem presents our profect at this wiki space
     2) Перейти в директорию, где вы хотите склонировать репозиторий.
     3) Выполнить команду:
     ```
-    git clone https://github.com/<username>/<my-repo>.git, где <username> - ваше имя пользователя на GitHub, а <my-repo> - название репозитория.
+    git clone https://github.com/<username>/<my-repo>.git, 
+    где <username> - ваше имя пользователя на GitHub, 
+    а <my-repo> - название репозитория.
     ```
 
 3) После выполнения этой команды будет создана новая директория с названием my-repo, в которой будут содержаться все файлы из репозитория. Теперь вы можете работать с файлами локально на своем компьютере и загружать изменения в репозиторий на GitHub с помощью команд git add, git commit и git push.
