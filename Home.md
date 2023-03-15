@@ -30,18 +30,10 @@ Java-Мышь taem presents our profect at this wiki space
 
 ![](https://lh3.googleusercontent.com/3iapXhuikmW1fflp4IrizFwWrbrfmtfOo1KVOUWQPR32KfPYKYSOwP5-E_wd8ORY7q_KJP73nJU-5b5lD7QArgDrYFHkBYp9AUGTGWVkD2bfdaMZ2LojIQ66iq7cuoajcmtYUw9iSJLTsK3mpPbSEkm8-1VsGgYaGZsQg_vcXuB5OuFaUep-DtHR7b4ASyIuBuELrzknIADVnh5cBxB7X33gDJn8jJw3B5bXhaXi1PkYcjLSXrqX3EWx7AM6WECM0SPzxXXR7L_a-NYzHrMAE8plSUtfHBsLexZAJKD-yQ6cJUKfRenpBNSuJJYmLOyN_ap9XNaFsuVr7E_BhORmqIL-PCmnzRF1ay4Y5xjCaseXMi-Sn-MDEHQcoboBI1RFHw_LYIcHeE4X0DCz-35ch6meMKAbzFKpQqyDgVuoMuBa-_9QkcmFaSr-XOdv7JmMNr0vm9yAqrpjjaOjhldqr06AoA-SJpbnQO_PNCLO6pRxYz7YZIJCu69_vRemb1CLq0uyCXLV938XX8kFF_WVDmhXRYFUWPzMidBR7cLNfSDhS6t8tyQ9wmma8-eU4XGEzvSi2SFbkguXx62dNA8izaJ4vn35cfWczxSeuDwM8kqYvmp454k7CVNBcBzj9bQkFYGwECa7-Pp4aqHZY8azENpPMbOG2Oksb3MM-Qy5Dq7-5VPRi9ezvRZ1VmtucfLReh0ing6OZMZ53nSYko5lVtJ28VyKCCrYgyda7RmNkbYuHuVILuMGoW9b_oLK6Gye-G2sJqIj9c5IS_05QEtxTHf6oHflm-oBMS0TSZBC6eepQkvgJvtdR9jBWx5GK7h8eKIFnoeQ9ObmU3lXV0e9KyW1zyJc5lAg-5d2icU3HkvKBfZxWOWyUkjH0OTj1a4r5VAWWNeoM5A2TPzMBVfhw42fyRCxA0l3X4ZqxU2HWWKOvPTXfhP26NQ3eeCITaM01Q9Yba52Q0lT1-POkNiHU4qZl9jq9YsHhOlxyFfVrZ0ebfsfTo40wBg53VhqWlHQ1zqcrqZ6Xrf8POzSqtxOmHlyB92Q=w1211-h764-no?authuser=0)
 
-## Классы
-
-В проекте используются следующие классы:
-
-- [ShelterAnimalsRun.java](https://github.com/roma17111/AnimalShelterAstana/blob/dev/src/main/java/animal/shelter/animalsshelter/ShelterAnimalsRun.java): класс, который запускает приложение.
-- [model](https://github.com/roma17111/AnimalShelterAstana/tree/dev/src/main/java/animal/shelter/animalsshelter/model): классы, которые реализует сущности Базы данных.
-- [controllers](https://github.com/roma17111/AnimalShelterAstana/tree/dev/src/main/java/animal/shelter/animalsshelter/controllers): классы, которые относиться к логике взаимодействия.
-- [service](https://github.com/roma17111/AnimalShelterAstana/tree/dev/src/main/java/animal/shelter/animalsshelter/service) - классы для работы с репозиториями и базой данных
-
 ## Java Doc
 
 Для каждого класса в проекте были созданы комментарии Java Doc, чтобы упростить понимание и использование кода. Комментарии содержат информацию о назначении класса, его методов и переменных, а также примеры использования.
+
 [ПОСМОТРЕТЬ СТРУКТУРУ ПРОЕКТА](https://astrekoi.github.io/tg.bot.javadoc/)
 
 ## Для запуска проекта необходимо:
